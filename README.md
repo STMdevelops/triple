@@ -44,6 +44,13 @@ For the web build:
 npx expo export --platform web
 ```
 
+## Brand assets
+
+The converging-routes mark is the source for the iOS app icon, splash artwork,
+Android launcher/adaptive icons (including themed monochrome), and web favicon.
+The Android foreground is transparent and padded for launcher masking. Keep the
+approved mark consistent when exporting to the Poseidon web subpath.
+
 ## Tests
 
 ```sh
